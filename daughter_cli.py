@@ -18,7 +18,7 @@ def main():
     parser.add_argument("--save", action="store_true", help="Ajoute le résultat dans poemes.txt")
     args = parser.parse_args()
 
-    folder = snapshot_download(REPO_ID, revision="a774da1")
+    folder = snapshot_download(REPO_ID, revision="a774da1ffa68ea5a4df18f22c88bed6a2be7af97")
     if folder not in sys.path:
         sys.path.insert(0, folder)
 
