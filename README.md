@@ -28,7 +28,7 @@ python daughter_cli.py -p "~今夜的月" -t 0.85 -n 80 -s 0
 ## Installation
 
 ```bash
-git clone [https://github.com/Dravenordagoat/Daughter-EIM1-incident.git](https://github.com/Dravenordagoat/Daughter-EIM1-incident.git)
+git clone https://github.com/Dravenordagoat/Daughter-EIM1-incident.git
 cd Daughter-EIM1-incident
 
 python3 -m venv .venv
