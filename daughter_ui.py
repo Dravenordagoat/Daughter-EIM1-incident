@@ -1,6 +1,10 @@
 import subprocess
 import sys
 
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parent
+CLI_PATH = BASE_DIR / "daughter_cli.py"
+
 def ask(label, default):
     val = input(f"{label} [{default}] : ").strip()
     return val if val else str(default)
@@ -25,7 +29,7 @@ def main():
 
             cmd = [
                 sys.executable,
-                "daughter_cli.py",
+                str(CLI_PATH),
                 "-p", prompt,
                 "-t", temp,
                 "-n", tokens,
@@ -35,7 +39,7 @@ def main():
                 cmd.append("--save")
 
             print("\n--- Génération en cours ---")
-            subprocess.run(cmd)
+            subprocess.run(cmd, cwd=BASE_DIR)
             print("---------------------------\n")
 
         except (KeyboardInterrupt, EOFError):
@@ -44,3 +48,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
